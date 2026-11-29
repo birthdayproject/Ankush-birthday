@@ -1,4 +1,4 @@
-const IMGS=["images/photo1.jpg","images/photo2.jpg","images/photo3.jpg","images/photo4.jpg","images/photo5.jpg"];
+const IMGS=["photo1.jpg","photo2.jpg","photo3.jpg","photo4.jpg","photo5.jpg"];
 const $=s=>document.querySelector(s);
 const slides=[...document.querySelectorAll('.slide')];
 let cur=0;const hooks={};
