@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ankush's Birthday</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Pacifico&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+<div id="rain" aria-hidden="true"></div>
+
+<!-- 1 -->
+<section class="slide active" id="s0">
+  <h2>Enter Passcode 💖</h2>
+  <p class="sub">4 digit code 🔐 to unlock your surprise</p>
+  <div class="lockwrap" id="lockwrap">
+    <svg viewBox="0 0 200 240" aria-hidden="true">
+      <defs>
+        <linearGradient id="pk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9cc9"/><stop offset="1" stop-color="#ff4f9a"/></linearGradient>
+        <linearGradient id="sv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#ffd9ec"/><stop offset="1" stop-color="#f4a6cb"/></linearGradient>
+      </defs>
+      <g class="shackle"><path d="M62 116V82a38 38 0 0 1 76 0v34" fill="none" stroke="#d98ab1" stroke-width="18" stroke-linecap="round"/><path d="M62 116V82a38 38 0 0 1 76 0v34" fill="none" stroke="url(#sv)" stroke-width="12" stroke-linecap="round"/></g>
+      <rect x="32" y="104" width="136" height="116" rx="30" fill="#c92b78"/>
+      <rect x="32" y="100" width="136" height="116" rx="30" fill="url(#pk)"/>
+      <ellipse cx="62" cy="120" rx="18" ry="8" fill="#fff" opacity=".35" transform="rotate(-20 62 120)"/>
+      <circle cx="78" cy="136" r="6" fill="#5b1236"/><circle cx="122" cy="136" r="6" fill="#5b1236"/>
+      <circle cx="80" cy="134" r="2" fill="#fff"/><circle cx="124" cy="134" r="2" fill="#fff"/>
+      <circle cx="60" cy="150" r="8" fill="#ff2f7e" opacity=".5"/><circle cx="140" cy="150" r="8" fill="#ff2f7e" opacity=".5"/>
+      <circle cx="100" cy="166" r="11" fill="#7a1f4d"/><path d="M96 170h8l3 20h-14z" fill="#7a1f4d"/>
+      <path d="M150 112c0-4 6-4 6 0 0-4 6-4 6 0 0 5-6 8-6 10 0-2-6-5-6-10z" fill="#fff" opacity=".8"/>
+    </svg>
+    <div class="keyel" id="keyel">
+      <svg viewBox="0 0 40 110" width="40" height="110" aria-hidden="true">
+        <defs><linearGradient id="gd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff2a8"/><stop offset=".5" stop-color="#ffc83d"/><stop offset="1" stop-color="#d98c00"/></linearGradient></defs>
+        <rect x="17" y="0" width="6" height="72" rx="3" fill="url(#gd)"/>
+        <rect x="23" y="8" width="10" height="6" rx="2" fill="url(#gd)"/><rect x="23" y="22" width="7" height="6" rx="2" fill="url(#gd)"/>
+        <circle cx="20" cy="88" r="17" fill="none" stroke="url(#gd)" stroke-width="8"/>
+        <path d="M20 96c-8-5-8-11-3-11 2 0 3 1 3 2 0-1 1-2 3-2 5 0 5 6-3 11z" fill="#ff3d8b"/>
+      </svg>
+    </div>
+  </div>
+  <div class="dots" id="dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+  <p class="err" id="err" role="alert"></p>
+  <div class="pad" id="pad"></div>
+</section>
+
+<!-- 2 -->
+<section class="slide" id="s1">
+  <h1>Happy Birthday<br>Ankush 🎂🎉</h1>
+  <div class="stage" id="stage1"></div>
+  <div>
+    <p class="q">Are you waiting for what next? 👀💕</p>
+    <div class="btns" id="btns"><button class="pill yes" id="yes">Yes 💖</button><button class="pill no" id="no">No</button></div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide" id="s2">
+  <h2>Pop all Balloons 🎈</h2>
+  <div class="field" id="field"></div>
+  <div class="words" id="words"><span>You</span><span>are</span><span>so</span><span class="sp">special ✨</span></div>
+</section>
+
+<!-- 4 -->
+<section class="slide" id="s3">
+  <div class="content">
+    <h2>Blow the Candle 🕯️</h2>
+    <div class="cake" id="cake">
+      <svg viewBox="0 0 300 280" aria-hidden="true">
+        <defs>
+          <linearGradient id="ch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a4b2d"/><stop offset="1" stop-color="#4e2616"/></linearGradient>
+          <linearGradient id="va" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf2"/><stop offset="1" stop-color="#ffe9a8"/></linearGradient>
+          <radialGradient id="fl" cx=".5" cy=".7" r=".6"><stop offset="0" stop-color="#fff7b0"/><stop offset=".6" stop-color="#ffb02e"/><stop offset="1" stop-color="#ff6a1a"/></radialGradient>
+        </defs>
+        <ellipse cx="150" cy="260" rx="135" ry="16" fill="#fff"/><ellipse cx="150" cy="256" rx="135" ry="14" fill="#ffe1ef"/>
+        <rect x="35" y="170" width="230" height="84" rx="14" fill="url(#ch)"/>
+        <path d="M35 190q15 22 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0v-16H35z" fill="#fff0c9" opacity=".9"/>
+        <rect x="65" y="110" width="170" height="68" rx="14" fill="url(#va)"/>
+        <path d="M65 132q14 20 28 0t28 0 28 0 28 0 28 0 28 0v-24H65z" fill="#7a4026"/>
+        <circle cx="95" cy="214" r="6" fill="#ff5a9a"/><circle cx="150" cy="224" r="6" fill="#ff5a9a"/><circle cx="205" cy="214" r="6" fill="#ff5a9a"/>
+        <circle cx="105" cy="150" r="5" fill="#ff9cc6"/><circle cx="195" cy="150" r="5" fill="#ff9cc6"/><circle cx="150" cy="158" r="5" fill="#ffc83d"/>
+        <rect x="140" y="62" width="20" height="52" rx="5" fill="#ff7eb3"/>
+        <path d="M140 76l20 10M140 92l20 10" stroke="#fff" stroke-width="4"/>
+        <g class="flame"><path d="M150 26c14 14 14 26 0 34-14-8-14-20 0-34z" fill="url(#fl)"/></g>
+        <g class="smoke"><path d="M150 50q-10-14 0-26t0-24" fill="none" stroke="#bbb" stroke-width="5" stroke-linecap="round"/></g>
+      </svg>
+    </div>
+    <p class="mic">Blow into your mic 🎤💨</p>
+    <button class="pill" id="tapblow" style="font-size:15px;padding:8px 18px">No mic? Tap to blow 💨</button>
+  </div>
+  <div class="wish" id="wish">Close your eyes &amp; make a wish 🌙✨</div>
+</section>
+
+<!-- 5 -->
+<section class="slide" id="s4">
+  <h2>Your Rose Bouquet 🌹</h2>
+  <div class="bq">
+    <div class="col l">
+      <div class="msg" style="animation-delay:.1s">Forevers Yours 🤍</div>
+      <div class="msg" style="animation-delay:.3s">You make my world beautiful</div>
+      <div class="msg" style="animation-delay:.5s">You are my sunshine ☀️</div>
+    </div>
+    <svg class="bouq" id="bouq" viewBox="0 0 200 270" aria-hidden="true"></svg>
+    <div class="col r">
+      <div class="msg" style="animation-delay:.2s">Happy Birthday Ankush ❤️</div>
+      <div class="msg" style="animation-delay:.4s">I'm lucky to have you 💗</div>
+      <div class="msg" style="animation-delay:.6s">My fav person 💕</div>
+    </div>
+  </div>
+  <button class="pill" id="b4" style="margin-top:20px">Next 💌</button>
+</section>
+
+<!-- 6 -->
+<section class="slide" id="s5">
+  <h2>Our Little Memories 📸</h2>
+  <div class="pstage"><div class="tape"></div><div class="pola" id="pola"><div class="ph"><img id="pimg" alt="Photo"></div><p id="pcap"></p></div></div>
+  <p class="num" id="pnum"></p>
+  <button class="pill" id="pnext">Next 💕</button>
+</section>
+
+<!-- 7 -->
+<section class="slide" id="s6">
+  <h2>A message from My Heart ❤️</h2>
+  <div class="pwrap">
+    <div class="tl" id="tl"></div><div class="tr" id="tr"></div>
+    <div class="paper" id="paper"><div class="txt" id="txt"></div></div>
+  </div>
+  <button class="pill" id="b6" hidden style="margin-top:6px">Continue 🎁</button>
+</section>
+
+<!-- 8 -->
+<section class="slide" id="s7">
+  <h2>One last thing 🎀</h2>
+  <p class="sub" id="tapsub">Tap the gift 👇</p>
+  <button class="giftbtn" id="gift" aria-label="Open the gift">
+    <svg viewBox="0 0 200 190" aria-hidden="true">
+      <rect x="28" y="84" width="144" height="98" rx="10" fill="#ff5a9a"/>
+      <rect x="88" y="84" width="24" height="98" fill="#ffd45e"/>
+      <circle cx="60" cy="125" r="6" fill="#fff" opacity=".6"/><circle cx="140" cy="150" r="6" fill="#fff" opacity=".6"/><circle cx="130" cy="108" r="4" fill="#fff" opacity=".6"/>
+      <g class="lid"><rect x="18" y="58" width="164" height="32" rx="10" fill="#ff7eb3"/><rect x="88" y="58" width="24" height="32" fill="#ffd45e"/>
+      <path d="M100 58c-30-34-56-4-30 2zM100 58c30-34 56-4 30 2z" fill="#ffc83d"/><circle cx="100" cy="58" r="9" fill="#ffb300"/></g>
+    </svg>
+  </button>
+  <div class="reveal" id="reveal">
+    <div class="hbd">HBD</div>
+    <div class="pair" id="pair"></div>
+    <p class="love">Lots of love for you ❤️</p>
+    <p class="once">Once Again Happy Birthday 🎂</p>
+    <div class="emo">🎉💖🥳💕🧸💗🎈</div>
+  </div>
+</section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
